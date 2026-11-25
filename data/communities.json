@@ -1973,5 +1973,37 @@
       "email": "office@hromadske.ua"
     },
     "descriptionCrh": "Hromadske.ua — 2013 senesi Lâyıqlıq İnqılâbınıñ başında jurnalistler tarafından tesis etilgen müstaqil ukrain içtimaiy-siyasiy mediyası."
+  },
+  {
+    "id": "lokalna-istoriia",
+    "name": "Локальна історія",
+    "nameEn": "Local History",
+    "region": "Львів",
+    "regionEn": "Lviv",
+    "regionSlug": "lviv",
+    "city": "Львів",
+    "cityEn": "Lviv",
+    "website": "https://localhistory.org.ua/",
+    "description": "Мультимедійне видавництво про минуле й сучасне України: журнал «Локальна історія», книжки, подкасти, відео та інтерактивні проєкти. Існує з 2013 року; починало із записів спогадів очевидців і оцифрування фотографій та документів.",
+    "descriptionEn": "A multimedia publisher about Ukraine's past and present: Local History magazine, books, podcasts, videos and interactive projects. Founded in 2013, it began by recording eyewitness memories and digitising photographs and documents.",
+    "descriptionCrh": "Ukrayinanıñ keçmişi ve bugüni aqqında multimediya neşriyatı: «Lokalna istoriia» (Yerli tarih) mecmuası, kitaplar, podkastlar, video ve interaktiv proyektler. 2013 senesinden berli çalışa; şaatlarnıñ hatırlavlarını yazıp, fotoresimler ve vesiqalarnı raqamlaştırıp başlağan.",
+    "communityIdea": "Учасники — не аудиторія, а партнери: голосують за теми, бачать видавничі плани й отримують журнал або книжки видавництва.",
+    "communityIdeaEn": "Members are partners, not an audience: they vote on topics, see the publishing plans and receive the magazine or the publisher's books.",
+    "communityIdeaCrh": "İştirakçiler — auditoriya degil, ortaqlar: mevzular içün sesler bereler, neşriyat planlarını köreler ve mecmua ya da neşriyatnıñ kitaplarını alalar.",
+    "communityUrl": "https://localhistory.org.ua/community/",
+    "platform": "website",
+    "badges": {
+      "recommended": false,
+      "whitelist": false,
+      "jti": false,
+      "registered": true
+    },
+    "registryInfo": {
+      "mediaId": "R30-03001"
+    },
+    "tags": [],
+    "status": "approved",
+    "example": false,
+    "logo": "https://www.google.com/s2/favicons?domain=localhistory.org.ua&sz=128"
   }
 ]
