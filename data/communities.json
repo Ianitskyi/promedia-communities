@@ -72,7 +72,7 @@
     "communityUrl": "https://bahmut.in.ua/donat/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -508,7 +508,7 @@
     "communityUrl": "https://frontliner.ua/pidtrymaty-media-frontliner/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": true,
       "jti": false,
       "registered": true
@@ -675,7 +675,7 @@
     "communityUrl": "https://base.monobank.ua/DrWy3MN11mRZfe",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -807,7 +807,7 @@
     "communityUrl": "https://rubryka.com/donate/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": true,
       "jti": false,
       "registered": true
@@ -873,7 +873,7 @@
     "communityUrl": "https://www.neformat.com.ua/support",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": false
@@ -960,7 +960,7 @@
     "communityUrl": "https://obrii.com.ua/pidtrymaty",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -993,7 +993,7 @@
     "communityUrl": "https://mediaport.ua/community/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1026,7 +1026,7 @@
     "communityUrl": "https://spilnota.nakypilo.ua/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1092,7 +1092,7 @@
     "communityUrl": "https://mistorichka.media/klub-ta-vplyv-mista-i-richky/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1125,7 +1125,7 @@
     "communityUrl": "https://base.monobank.ua/13GjnPd349yhMA#subscriptions",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1158,7 +1158,7 @@
     "communityUrl": "https://pechera.info/club.html",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1226,7 +1226,7 @@
     "communityUrl": "https://ngl.media/community/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1429,7 +1429,7 @@
     "communityUrl": "https://base.monobank.ua/grntmedia#subscriptions",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1591,7 +1591,7 @@
     "communityUrl": "https://texty.org.ua/p/support/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": true
@@ -1656,7 +1656,7 @@
     "communityUrl": "https://divoche.media/support/",
     "platform": "website",
     "badges": {
-      "recommended": false,
+      "recommended": true,
       "whitelist": false,
       "jti": false,
       "registered": false
@@ -1956,7 +1956,7 @@
     "communityUrl": "https://community.hromadske.ua/",
     "platform": "website",
     "badges": {
-      "recommended": true,
+      "recommended": false,
       "whitelist": true,
       "jti": false,
       "registered": true
