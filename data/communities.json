@@ -140,7 +140,7 @@
     "badges": {
       "recommended": true,
       "whitelist": false,
-      "jti": false,
+      "jti": true,
       "registered": false
     },
     "tags": [],
@@ -293,7 +293,7 @@
     "badges": {
       "recommended": true,
       "whitelist": false,
-      "jti": false,
+      "jti": true,
       "registered": true
     },
     "tags": [],
@@ -425,7 +425,7 @@
     "badges": {
       "recommended": true,
       "whitelist": false,
-      "jti": false,
+      "jti": true,
       "registered": true
     },
     "tags": [],
@@ -1094,7 +1094,7 @@
     "badges": {
       "recommended": true,
       "whitelist": false,
-      "jti": false,
+      "jti": true,
       "registered": true
     },
     "tags": [],
@@ -1683,7 +1683,7 @@
     "badges": {
       "recommended": true,
       "whitelist": false,
-      "jti": false,
+      "jti": true,
       "registered": true
     },
     "tags": [],
@@ -1966,7 +1966,7 @@
     "badges": {
       "recommended": false,
       "whitelist": true,
-      "jti": false,
+      "jti": true,
       "registered": true
     },
     "tags": [],
