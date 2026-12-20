@@ -138,7 +138,8 @@ const I18N = {
     addForm: {
       eyebrow: "Додати спільноту",
       title: "Додайте свою медіаспільноту",
-      lede: "Заповніть форму нижче й надішліть — заявка проходить премодерацію.",
+      lede: "Щоб додати медіа на карту, напишіть нам на info@promedia.report.",
+      emailHtml: "<p>У листі вкажіть:</p><ul><li>назву медіа й адресу сайту;</li><li>посилання на сторінку спільноти, де можна долучитися;</li><li>місто й область;</li><li>кілька речень про те, що це за медіа і чому варто долучитися до його спільноти.</li></ul><p><a class=\"add-btn\" href=\"mailto:info@promedia.report\">Написати на info@promedia.report</a></p><p class=\"form-note\">Кожне медіа ми перевіряємо, перш ніж додати на карту.</p>",
       backToMap: "← До карти",
       name: { label: "Назва медіа", placeholder: "Наприклад: Суспільне Новини" },
       website: { label: "Сайт медіа", placeholder: "https://example.com" },
@@ -354,7 +355,8 @@ const I18N = {
     addForm: {
       eyebrow: "Add a community",
       title: "Add your media community",
-      lede: "Fill out the form below and submit — submissions go through pre-moderation.",
+      lede: "To add a media outlet to the map, write to us at info@promedia.report.",
+      emailHtml: "<p>In your email, please include:</p><ul><li>the outlet's name and website;</li><li>a link to the community page where people can join;</li><li>the city and region;</li><li>a few sentences about the outlet and why people should join its community.</li></ul><p><a class=\"add-btn\" href=\"mailto:info@promedia.report\">Write to info@promedia.report</a></p><p class=\"form-note\">We check every outlet before adding it to the map.</p>",
       backToMap: "← Back to the map",
       name: { label: "Media name", placeholder: "E.g.: Suspilne News" },
       website: { label: "Media website", placeholder: "https://example.com" },
@@ -574,7 +576,8 @@ const I18N = {
     addForm: {
       eyebrow: "Cemaat qoşmaq",
       title: "Mediya cemaatiñizni qoşuñız",
-      lede: "Aşağıdaki formanı toldurıp yiberiñiz — arza moderatsiyadan keçe.",
+      lede: "Mediyanı haritağa qoşmaq içün bizge info@promedia.report adresine yazıñız.",
+      emailHtml: "<p>Mektüpte bildiriñiz:</p><ul><li>mediyanıñ adını ve sayt adresini;</li><li>qoşulmaq mümkün olğan cemaat saifesiniñ bağlantısını;</li><li>şeerni ve vilâyetni;</li><li>bu mediya aqqında ve ne içün onıñ cemaatine qoşulmaq kerek olğanı aqqında bir qaç cümle.</li></ul><p><a class=\"add-btn\" href=\"mailto:info@promedia.report\">info@promedia.report adresine yazmaq</a></p><p class=\"form-note\">Er bir mediyanı haritağa qoşmazdan evel teşkeremiz.</p>",
       backToMap: "← Haritağa",
       name: { label: "Mediyanıñ adı", placeholder: "Meselâ: Suspilne Haberleri" },
       website: { label: "Mediyanıñ saytı", placeholder: "https://example.com" },

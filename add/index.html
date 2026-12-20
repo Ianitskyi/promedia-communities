@@ -34,91 +34,17 @@
   <div class="eyebrow" data-i18n="addForm.eyebrow">Додати спільноту</div>
   <h1 data-i18n="addForm.title">Додайте свою медіаспільноту</h1>
   <p class="lede" data-i18n="addForm.lede">
-    Заповніть форму нижче й надішліть — заявка проходить премодерацію.
+    Щоб додати медіа на карту, напишіть нам на info@promedia.report.
   </p>
 </section>
 
 <section class="form-section">
-  <form class="community-form" id="community-form" novalidate>
-
-    <label class="form-field">
-      <span data-i18n="addForm.name.label">Назва медіа</span>
-      <input type="text" id="f-name" data-i18n-placeholder="addForm.name.placeholder" placeholder="Наприклад: Суспільне Новини" required />
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.website.label">Сайт медіа</span>
-      <input type="url" id="f-website" data-i18n-placeholder="addForm.website.placeholder" placeholder="https://example.com" required />
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.logo.label">Логотип медіа (опційно)</span>
-      <small data-i18n="addForm.logo.hint">PNG, JPG, SVG або WebP, до 2 МБ. Якщо не завантажите — спробуємо підтягнути іконку сайту автоматично.</small>
-      <input type="file" id="f-logo" accept="image/png,image/jpeg,image/svg+xml,image/webp" />
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.communityUrl.label">Посилання на спільноту (де підписатися)</span>
-      <small data-i18n="addForm.communityUrl.hint">Посилання, за яким можна переказати гроші та долучитися до спільноти</small>
-      <input type="url" id="f-community-url" data-i18n-placeholder="addForm.communityUrl.placeholder" placeholder="https://t.me/example" required />
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.description.label">Короткий опис медіа та ключова ідея спільноти</span>
-      <small data-i18n="addForm.description.hint">Що це за медіа і чому варто підписатися на його спільноту.</small>
-      <textarea id="f-description" rows="4" required></textarea>
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.city.label">Місто</span>
-      <input type="text" id="f-city" data-i18n-placeholder="addForm.city.placeholder" placeholder="Львів" required />
-    </label>
-
-    <label class="form-field">
-      <span data-i18n="addForm.region.label">Область</span>
-      <small data-i18n="addForm.region.hint">Медіа на карті прив'язується до області (контурна схематична карта, без точних координат).</small>
-      <select class="select-input" id="f-region" required>
-        <option value="" data-i18n="addForm.region.placeholder">Оберіть область</option>
-      </select>
-    </label>
-
-    <fieldset class="form-field checkbox-group">
-      <legend data-i18n="addForm.badgesLabel">Позначки (якщо застосовно)</legend>
-      <label><input type="checkbox" id="f-badge-recommended" /> <span data-i18n="addForm.badgeRecommended">На мапі рекомендованих медіа</span></label>
-      <label><input type="checkbox" id="f-badge-whitelist" /> <span data-i18n="addForm.badgeWhitelist">У білому списку ЗМІ</span></label>
-      <label><input type="checkbox" id="f-badge-jti" /> <span data-i18n="addForm.badgeJti">Має міжнародний знак JTI (Journalism Trust Initiative)</span></label>
-    </fieldset>
-
-    <fieldset class="form-field checkbox-group">
-      <legend data-i18n="addForm.tagsLabel">Теги (опційно)</legend>
-      <label><input type="checkbox" id="f-tag-investigative" /> <span data-i18n="addForm.tagInvestigative">Розслідувальне медіа</span></label>
-      <label><input type="checkbox" id="f-tag-war" /> <span data-i18n="addForm.tagWarJournalism">Воєнна журналістика</span></label>
-      <label><input type="checkbox" id="f-tag-culture" /> <span data-i18n="addForm.tagCulture">Медіа про культуру</span></label>
-      <label><input type="checkbox" id="f-tag-science" /> <span data-i18n="addForm.tagScience">Наукове медіа</span></label>
-    </fieldset>
-
-    <label class="form-field">
-      <span data-i18n="addForm.contact.label">Контакт заявника (email або телефон)</span>
-      <small data-i18n="addForm.contact.hint">Щоб ми могли зв'язатися, якщо виникнуть питання щодо заявки.</small>
-      <input type="text" id="f-contact" />
-    </label>
-
-    <div class="honeypot-field" aria-hidden="true">
-      <label>Company<input type="text" id="f-company" name="company" tabindex="-1" autocomplete="off" /></label>
-    </div>
-
-    <p class="form-error" id="form-error" data-i18n="addForm.requiredError" hidden>Заповніть, будь ласка, усі обов'язкові поля.</p>
-    <p class="form-success" id="form-success" data-i18n="addForm.success" hidden>Дякуємо! Заявку надіслано, вона на розгляді модератора.</p>
-
-    <button class="add-btn submit-btn" type="submit" id="submit-btn" data-i18n="addForm.submit">Надіслати заявку</button>
-    <p class="form-note" data-i18n="addForm.note">Заявка проходить премодерацію перед публікацією.</p>
-  </form>
+  <div class="community-form" data-i18n-html="addForm.emailHtml"></div>
 </section>
 
 
 
-<script src="../js/i18n.js?v=20261002-paths"></script>
-<script src="../js/add-form.js"></script>
+<script src="../js/i18n.js?v=20261220-email"></script>
 <script defer src="https://news.promedia.report/js/promedia-memorial-popup.js"></script>
 <promedia-global-footer></promedia-global-footer>
 <script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script>
