@@ -1,0 +1,65 @@
+name: Notify about new community submission
+
+# Коли форма /add (через Cloudflare Worker) дописує в data/communities.json запис зі статусом
+# "pending", цей workflow відкриває issue з призначенням власнику репозиторію; GitHub сам
+# сповіщає про призначене issue. Контактів заявника в issue не пишемо: репозиторій публічний.
+# Рішення від 20.12.2026: заявка «Одеське життя» чекала понад два місяці, бо сигналу не було.
+
+on:
+  push:
+    branches: [main]
+    paths: [data/communities.json]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Find new pending entries and open an issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { execSync } = require('child_process');
+            const before = context.payload.before;
+            let old = [];
+            if (before && !/^0+$/.test(before)) {
+              try { old = JSON.parse(execSync(`git show ${before}:data/communities.json`, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })); }
+              catch (e) { core.warning('Не вдалося прочитати попередню версію: ' + e.message); }
+            }
+            const wasPending = new Set(old.filter(i => i.status === 'pending').map(i => i.id));
+            const now = JSON.parse(fs.readFileSync('data/communities.json', 'utf8'));
+            const fresh = now.filter(i => i.status === 'pending' && !wasPending.has(i.id));
+            if (!fresh.length) { core.info('Нових заявок немає'); return; }
+
+            for (const e of fresh) {
+              const lines = [
+                `Через форму на communities.promedia.report надійшла нова заявка. Вона ще не показується на карті.`,
+                ``,
+                `- **Медіа:** ${e.name}`,
+                `- **Сайт:** ${e.website}`,
+                `- **Сторінка спільноти:** ${e.communityUrl}`,
+                `- **Регіон:** ${e.region}${e.city ? ', ' + e.city : ''}`,
+                `- **Опис:** ${e.description}`,
+                e.communityIdea ? `- **Ідея спільноти:** ${e.communityIdea}` : null,
+                `- **id:** \`${e.id}\``,
+                ``,
+                `Схвалити чи відхилити: https://communities.promedia.report/admin/`,
+                ``,
+                `Закрийте це issue після модерації.`
+              ].filter(l => l !== null);
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: `Нова заявка на карту спільнот: ${e.name}`,
+                body: lines.join('\n'),
+                assignees: [context.repo.owner]
+              });
+            }
