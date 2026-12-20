@@ -138,7 +138,7 @@ const I18N = {
     addForm: {
       eyebrow: "Додати спільноту",
       title: "Додайте свою медіаспільноту",
-      lede: "Заповніть форму нижче й надішліть — заявка проходить премодерацію, зазвичай публікуємо за 1-2 робочих дні.",
+      lede: "Заповніть форму нижче й надішліть — заявка проходить премодерацію.",
       backToMap: "← До карти",
       name: { label: "Назва медіа", placeholder: "Наприклад: Суспільне Новини" },
       website: { label: "Сайт медіа", placeholder: "https://example.com" },
@@ -166,7 +166,7 @@ const I18N = {
       submitting: "Надсилаємо…",
       success: "Дякуємо! Заявку надіслано, вона на розгляді модератора.",
       submitError: "Не вдалося надіслати заявку. Спробуйте ще раз або напишіть на info@promedia.report.",
-      note: "Заявка проходить премодерацію — зазвичай публікуємо за 1-2 робочих дні.",
+      note: "Заявка проходить премодерацію перед публікацією.",
       requiredError: "Заповніть, будь ласка, усі обов'язкові поля."
     },
     admin: {
@@ -354,7 +354,7 @@ const I18N = {
     addForm: {
       eyebrow: "Add a community",
       title: "Add your media community",
-      lede: "Fill out the form below and submit — submissions go through pre-moderation, usually published within 1-2 business days.",
+      lede: "Fill out the form below and submit — submissions go through pre-moderation.",
       backToMap: "← Back to the map",
       name: { label: "Media name", placeholder: "E.g.: Suspilne News" },
       website: { label: "Media website", placeholder: "https://example.com" },
@@ -382,7 +382,7 @@ const I18N = {
       submitting: "Submitting…",
       success: "Thank you! Your submission has been sent and is awaiting moderator review.",
       submitError: "Couldn't submit the form. Please try again or email info@promedia.report.",
-      note: "Submissions go through pre-moderation — usually published within 1-2 business days.",
+      note: "Submissions go through pre-moderation before publication.",
       requiredError: "Please fill in all required fields."
     },
     admin: {
@@ -574,7 +574,7 @@ const I18N = {
     addForm: {
       eyebrow: "Cemaat qoşmaq",
       title: "Mediya cemaatiñizni qoşuñız",
-      lede: "Aşağıdaki formanı toldurıp yiberiñiz — arza moderatsiyadan keçe, adeten 1-2 iş künü içinde derc etemiz.",
+      lede: "Aşağıdaki formanı toldurıp yiberiñiz — arza moderatsiyadan keçe.",
       backToMap: "← Haritağa",
       name: { label: "Mediyanıñ adı", placeholder: "Meselâ: Suspilne Haberleri" },
       website: { label: "Mediyanıñ saytı", placeholder: "https://example.com" },
@@ -602,7 +602,7 @@ const I18N = {
       submitting: "Yiberemiz…",
       success: "Sağ oluñız! Arza yiberildi, o moderatornıñ baqışında.",
       submitError: "Arzanı yibermek mümkün olmadı. Bir daa deneñiz ya da info@promedia.report adresine yazıñız.",
-      note: "Arza moderatsiyadan keçe — adeten 1-2 iş künü içinde derc etemiz.",
+      note: "Arza derc etilmezden evel moderatsiyadan keçe.",
       requiredError: "Lütfen, bütün mecburiy saalarnı toldurıñız."
     },
 
